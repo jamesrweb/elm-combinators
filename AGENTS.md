@@ -9,27 +9,27 @@ friends) as small, composable, fully typed functions.
 ## Layout
 
 ```
-./                         # repository root
-├── .agents/               # agent configuration (DotAgents protocol)
-├── .git/                  # git internals
-├── .github/               # CI and CD workflows plus shared composite actions
-├── elm-home/              # generated patched Elm build, gitignored
-├── elm-stuff/             # generated Elm build artefacts, gitignored
-├── node_modules/          # installed dependencies, gitignored
-├── review/                # elm-review project
-├── src/                   # exposed package source
-├── tests/                 # test suites and generated verify-examples output
-├── .gitattributes         # git attributes
-├── .gitignore             # git ignore rules
-├── AGENTS.md              # this file
-├── biome.json             # Biome configuration
-├── CLAUDE.md              # symlink to AGENTS.md
-├── elm.json               # Elm manifest
-├── LICENSE                # BSD 3-Clause licence
-├── package.json           # pnpm manifest and scripts
-├── pnpm-lock.yaml         # pnpm lockfile
-├── pnpm-workspace.yaml    # pnpm workspace settings
-└── README.md              # human-facing documentation
+./                         # repository root.
+├── .agents/               # agent configuration (DotAgents protocol).
+├── .git/                  # git internals.
+├── .github/               # CI and CD workflows plus shared composite actions.
+├── elm-home/              # generated patched Elm build, gitignored.
+├── elm-stuff/             # generated Elm build artefacts, gitignored.
+├── node_modules/          # installed dependencies, gitignored.
+├── review/                # elm-review project.
+├── src/                   # exposed package source.
+├── tests/                 # test suites and generated verify-examples output.
+├── .gitattributes         # git attributes.
+├── .gitignore             # git ignore rules.
+├── AGENTS.md              # this file.
+├── biome.json             # Biome configuration.
+├── CLAUDE.md              # symlink to AGENTS.md.
+├── elm.json               # Elm manifest.
+├── LICENSE                # BSD 3-Clause licence.
+├── package.json           # pnpm manifest and scripts.
+├── pnpm-lock.yaml         # pnpm lockfile.
+├── pnpm-workspace.yaml    # pnpm workspace settings.
+└── README.md              # human-facing documentation.
 ```
 
 ## Commands
@@ -76,9 +76,9 @@ package's compatibility contract. Do not edit them casually.
 
 ## Pointers
 
-- `.agents/agents.md` - the slim agent guidelines for this repository
-- `.agents/knowledge/repo-overview/` - the injected repo overview note
-- `README.md` - the human-facing documentation
+- `.agents/agents.md`: the slim agent guidelines for this repository.
+- `.agents/knowledge/repo-overview/`: the injected repo overview note.
+- `README.md`: the human-facing documentation.
 
 ## Open topics
 
