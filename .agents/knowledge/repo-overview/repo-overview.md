@@ -1,10 +1,12 @@
 ---
-kind: note
-id: repo-overview
-title: Repo overview - elm-combinators
 context: auto
+createdAt: 1794104962
+id: repo-overview
+kind: note
 summary: What the elm-combinators package is, how it is laid out, how to run its gates, and how CI and CD release it.
 tags: overview, architecture, elm, ci-cd
+title: Repo overview - elm-combinators
+updatedAt: 1797508800
 ---
 
 # Repo overview - elm-combinators
